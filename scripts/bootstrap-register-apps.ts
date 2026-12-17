@@ -77,8 +77,8 @@ interface Config {
 }
 
 const ENV_DEFAULTS: Record<Env, { graphqlUrl: string }> = {
-  prod: { graphqlUrl: 'https://api.equipmentshare.com/es-erp-api/graphql' },
-  stage: { graphqlUrl: 'https://staging-api.equipmentshare.com/es-erp-api/graphql' },
+  prod: { graphqlUrl: 'https://api.t3os.com/es-erp-api/graphql' },
+  stage: { graphqlUrl: 'https://staging-api.t3os.com/es-erp-api/graphql' },
 };
 
 function loadConfig(): Config {

@@ -10,7 +10,7 @@ Reference apps demonstrating the three T3OS developer auth flows. Each app is a 
 | **Workspace Hello World** | Workspace-installed (one-shot install JWT → `X-API-Key`) | [t3os-workspace-hello-world.vercel.app](https://t3os-workspace-hello-world.vercel.app) | [`apps/workspace-hello-world`](./apps/workspace-hello-world) |
 | **OIDC Hello World**      | Sign-in-only OpenID Connect (no workspace, no API)       | [t3os-oidc-hello-world.vercel.app](https://t3os-oidc-hello-world.vercel.app)           | [`apps/oidc-hello-world`](./apps/oidc-hello-world)           |
 
-All three apps run against **production T3OS Auth0** and are registered as PUBLIC + LIVE in the T3OS marketplace. The OAuth and Workspace apps additionally talk to the prod ERP GraphQL endpoint (`api.equipmentshare.com/es-erp-api/graphql`); the OIDC app does not — sign-in only.
+All three apps run against **production T3OS Auth0** and are registered as PUBLIC + LIVE in the T3OS marketplace. The OAuth and Workspace apps use the production ERP GraphQL endpoint (`api.t3os.com/es-erp-api/graphql`). The OIDC app demonstrates sign-in.
 
 ## Which one do I want?
 
